@@ -1,7 +1,7 @@
 # インストール
 
-`git clone https://github.com/BasisC/oss-zaico.git` 
-`composer install` 
+`git clone https://github.com/BasisC/oss-zaico.git ` 
+`composer install ` 
 
 .envファイルを作成する
 
